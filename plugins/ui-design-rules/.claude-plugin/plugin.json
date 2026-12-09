@@ -1,0 +1,9 @@
+{
+  "name": "ui-design-rules",
+  "displayName": "UI Design Rules",
+  "version": "1.0.0",
+  "description": "Design rules and a do-not list Claude applies whenever it builds, styles or reviews a UI, web page, component or landing page.",
+  "author": { "name": "Brandon Chan Fennimore" },
+  "license": "MIT",
+  "keywords": ["ui", "design", "css", "frontend"]
+}

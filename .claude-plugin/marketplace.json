@@ -1,0 +1,25 @@
+{
+  "name": "brandonchanfennimore-skills",
+  "owner": {
+    "name": "Brandon Chan Fennimore"
+  },
+  "metadata": {
+    "description": "Claude Code skills by Brandon Chan Fennimore"
+  },
+  "plugins": [
+    {
+      "name": "ui-design-rules",
+      "source": "./plugins/ui-design-rules",
+      "description": "Design rules and a do-not list Claude applies whenever it builds, styles or reviews a UI.",
+      "version": "1.0.0",
+      "category": "design"
+    },
+    {
+      "name": "legal-risk-audit",
+      "source": "./plugins/legal-risk-audit",
+      "description": "Audits a web app for 6 common legal risks and fixes them after you approve.",
+      "version": "1.0.0",
+      "category": "security"
+    }
+  ]
+}

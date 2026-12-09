@@ -1,0 +1,9 @@
+{
+  "name": "legal-risk-audit",
+  "displayName": "Legal Risk Audit",
+  "version": "1.0.0",
+  "description": "Audits a web app for 6 common legal risks (age gate, third-party fonts, session replay, marketing emails, auto-renewal terms, DMCA agent) and fixes them after you approve.",
+  "author": { "name": "Brandon Chan Fennimore" },
+  "license": "MIT",
+  "keywords": ["legal", "compliance", "gdpr", "audit"]
+}
