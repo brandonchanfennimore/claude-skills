@@ -3,7 +3,7 @@
 Install the marketplace, then the plugins you want:
 
 ```
-/plugin marketplace add <your-user>/claude-skills
+/plugin marketplace add brandonchanfennimore/claude-skills
 /plugin install ui-design-rules@brandonchanfennimore-skills
 /plugin install legal-risk-audit@brandonchanfennimore-skills
 ```
